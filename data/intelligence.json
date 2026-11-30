@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T04:06:57Z",
-  "updateNote": "本次更新说明（一句，含数据来源与日期）：根据我的钢铁网、亚洲金属网、百川盈孚数据更新，截至2026年11月27日",
+  "lastUpdated": "2026-11-30T04:03:49Z",
+  "updateNote": "本次更新说明（一句，含数据来源与日期）：根据包头稀土产品交易所显示，2026年11月19日稀土主流产品价格整体上涨，氧化镨钕均价72.50万元/吨，上涨0.23万元/吨；金属镨钕均价87.71万元/吨，上涨0.13万元/吨；氧化镝均价155.41万元/吨，上涨0.70万元/吨；氧化铽均价648.00万元/吨，上涨1.45万元/吨。日期：2026-11-19。",
   "meta": {
     "title": "磁材行业竞社情报监测站",
     "subtitle": "稀土永磁材料行业上市公司竞争情报可视化看板",
@@ -9,26 +9,26 @@
     "updateSchedule": "每日 12:00 自动更新"
   },
   "rareEarth": {
-    "marketSummary": "稀土及磁材市场综述：2026年11月，稀土市场整体偏弱，氧化镨钕、氧化钕、氧化镥、氧化铕、氧化镧铈等产品成交信息较少。氧化镨钕均价73.24万元/吨，下跌0.13万元/吨；金属镨钕均价88.87万元/吨，下跌0.01万元/吨；氧化镝均价158.92万元/吨，下跌1.42万元/吨；氧化铽均价674.89万元/吨，下跌4.49万元/吨。市场僵持促使贸易商让利销售，但工厂报价相对平稳，下游企业需求仍有待放量。",
+    "marketSummary": "稀土及磁材市场综述（一段话）：当前稀土市场活跃度尚可，但买方畏高情绪有所显现，成交情况受到一定影响。氧化镨钕、氧化钕、氧化铽等产品成交信息较少，市场较为冷清。中重稀土方面，氧化镝、氧化铽受大厂采购支撑，价格继续上涨。镨钕类产品在金属企业采购带动下，低价货源明显收紧，价格涨幅较大。磁材企业采购仍较谨慎，价格变化相对平稳。整体来看，近期稀土产品价格整体上行，但市场存在畏高情绪，预计短期内价格或继续稳中有升。",
     "currentPrices": [
       {
         "name": "金属镨",
-        "category": "轻稀土",
-        "price": 97.25,
+        "category": "重稀土",
+        "price": 96.0,
         "unit": "万元/吨",
-        "change": -5000,
-        "changeDesc": "较上次持平",
-        "date": "2026-11-29",
+        "change": -1.77,
+        "changeDesc": "较上次下降",
+        "date": "2026-11-30",
         "source": "我的钢铁网"
       },
       {
         "name": "金属钕",
-        "category": "轻稀土",
+        "category": "重稀土",
         "price": 93.25,
         "unit": "万元/吨",
-        "change": -2500,
-        "changeDesc": "较上次持平",
-        "date": "2026-11-29",
+        "change": 0,
+        "changeDesc": "持平（与上一交易日一致）",
+        "date": "2026-11-30",
         "source": "我的钢铁网"
       },
       {
@@ -38,17 +38,17 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "上海钢联网"
       },
       {
         "name": "氧化镨钕",
         "category": "轻稀土",
-        "price": 73.1,
+        "price": 73.0,
         "unit": "万元/吨",
-        "change": 0,
-        "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-11-29",
+        "change": 0.23,
+        "changeDesc": "较上次上涨",
+        "date": "2026-11-30",
         "source": "我的钢铁网"
       },
       {
@@ -58,7 +58,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "我的钢铁网"
       },
       {
@@ -68,7 +68,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "我的钢铁网"
       },
       {
@@ -78,7 +78,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "上海钢联网"
       },
       {
@@ -86,9 +86,9 @@
         "category": "重稀土",
         "price": 157.0,
         "unit": "万元/吨",
-        "change": 50000,
-        "changeDesc": "较上次上涨",
-        "date": "2026-11-29",
+        "change": 0,
+        "changeDesc": "持平（与上一交易日一致）",
+        "date": "2026-11-30",
         "source": "我的钢铁网"
       },
       {
@@ -98,7 +98,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "我的钢铁网"
       }
     ],
@@ -562,31 +562,31 @@
     "strategies": [
       {
         "title": "锁价长协",
-        "detail": "与稀土供应商签订长期锁价协议，稳定原材料成本，降低价格波动风险。"
+        "detail": "与稀土供应商签订长期锁价协议，锁定原料成本，降低价格波动风险。"
+      },
+      {
+        "title": "套期保值",
+        "detail": "利用金融工具进行套期保值，对冲稀土价格波动风险，稳定经营预期。"
       },
       {
         "title": "库存调节",
-        "detail": "根据市场走势，择时调节库存水平，避免在价格高峰期采购，降低库存持有成本。"
-      },
-      {
-        "title": "产品结构优化",
-        "detail": "提高高毛利/高牌号产品占比，增强盈利能力，分散对重稀土原料的依赖。"
+        "detail": "根据市场走势，择时调节原材料库存，避免高价采购，优化资金使用效率。"
       },
       {
         "title": "技术替代",
-        "detail": "推进无重稀土与晶界扩散技术降低单耗，减少对高价格重稀土的依赖，提升成本竞争力。"
+        "detail": "推进无重稀土与晶界扩散技术，降低对高价格重稀土的依赖，降低成本。"
       },
       {
-        "title": "回收料利用",
-        "detail": "增加回收料的利用比例，降低原材料采购成本，实现绿色可持续发展。"
+        "title": "回收利用",
+        "detail": "提高稀土回收料的利用比例，降低原材料采购成本，实现绿色环保生产。"
       },
       {
         "title": "价格传导",
-        "detail": "根据原材料成本变化，适时向下游客户进行价格传导，保持自身利润空间。"
+        "detail": "向下游客户进行价格传导，将部分原料成本上涨压力转移至终端市场。"
       },
       {
-        "title": "海外业务拓展",
-        "detail": "拓展海外市场和非稀土业务，对冲国内市场风险，实现多元化发展。"
+        "title": "海外业务",
+        "detail": "拓展海外市场和非稀土业务，对冲单一市场风险，实现多元化发展。"
       }
     ]
   },
@@ -1331,6 +1331,18 @@
       "id": "act-20261128-09"
     },
     {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-11-28",
+      "title": "宁波韵升(600366)周评:本周涨2.89%,主力资金合计净流出1863.91万元",
+      "description": "宁波韵升11月28日收盘于8.91元,较上周上涨2.89%。本周主力资金合计净流出1863.91万元,游资资金合计净流出2444.17万元,散户资金合计净流入4308.08万元。",
+      "source": "证券之星",
+      "sourceUrl": "https://stock.stockstar.com/RB2026112800008536.shtml",
+      "id": "act-20261128-03"
+    },
+    {
       "company": "dadi",
       "companyName": "大地熊",
       "dimension": "market",
@@ -1379,6 +1391,30 @@
       "id": "act-20261127-11"
     },
     {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-11-27",
+      "title": "宁波韵升周涨2.89%,主力资金合计净流出1863.91万元",
+      "description": "宁波韵升11月27日收盘于8.91元,较上周上涨2.89%。本周主力资金合计净流出1863.91万元,游资资金合计净流出2444.17万元,散户资金合计净流入4308.08万元。",
+      "source": "证券之星",
+      "sourceUrl": "https://stock.stockstar.com/RB2026112800008543.shtml",
+      "id": "act-20261127-02"
+    },
+    {
+      "company": "dadi",
+      "companyName": "大地熊",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-11-27",
+      "title": "大地熊:2026年半年度报告",
+      "description": "大地熊2026年半年度报告发布。",
+      "source": "无",
+      "sourceUrl": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688077&id=12498311",
+      "id": "act-20261127-08"
+    },
+    {
       "company": "dadi",
       "companyName": "大地熊",
       "dimension": "market",
@@ -1401,6 +1437,18 @@
       "source": "腾讯网",
       "sourceUrl": "",
       "id": "act-20261126-06"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-11-26",
+      "title": "同花顺资讯：连续超卖2日,宁波韵升最新收盘价8.4元,下跌1.98%",
+      "description": "宁波韵升11月26日收盘报8.4元,较上一交易日下跌1.98%。近20个交易日,宁波韵升股价累计下跌14.11%。",
+      "source": "同花顺财经网",
+      "sourceUrl": "",
+      "id": "act-20261126-05"
     },
     {
       "company": "yunsheng",
@@ -1496,6 +1544,18 @@
       "description": "大地熊(688077)近期的平均成本为18.80元，空头行情中，目前反弹趋势有所减缓，投资者可适当关注。该公司运营状况尚可，暂时未获得多数机构的显著认同，后续可继续关注。",
       "source": "同花顺财经网",
       "sourceUrl": "https://doctor.10jqka.com.cn/688077/",
+      "id": "act-20261124-04"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-11-24",
+      "title": "宁波韵升跌0.99%,成交额1.50亿元,近5日主力净流入-5346.18万",
+      "description": "宁波韵升11月24日跌0.99%,成交额1.50亿元,近5日主力净流入-5346.18万元。",
+      "source": "新浪网",
+      "sourceUrl": "http://finance.sina.com.cn/stock/aiassist/ggsp/2026-11-24/doc-inizvkme7769596.shtml",
       "id": "act-20261124-04"
     },
     {
@@ -2013,6 +2073,18 @@
       "source": "证券之星",
       "sourceUrl": "https://stock.stockstar.com/RB2026111600017883.shtml",
       "id": "act-20261116-06"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-11-16",
+      "title": "宁波韵升:11月16日获融资买入1932.35万元,融资余额4.62亿元占流通市值比例4.44%,低于近一年40%分位水平",
+      "description": "宁波韵升11月16日获融资买入1932.35万元,融资偿还1196.43万元,融资净买入735.93万元。截至11月16日,融资余额4.62亿元,占流通市值的4.44%,低于近一年40%分位水平。",
+      "source": "新浪证券-红岸工作室",
+      "sourceUrl": "http://baijiahao.baidu.com/s?id=1882104742965538716&wfr=spider&for=pc",
+      "id": "act-20261116-01"
     },
     {
       "company": "yunsheng",
@@ -2653,6 +2725,18 @@
     {
       "company": "yingluohua",
       "companyName": "英洛华",
+      "dimension": "tech",
+      "dimensionName": "工艺技术",
+      "date": "2026-11-11",
+      "title": "英洛华:2026年11月05日披露公司于2026年11月04日接待1家机构调研",
+      "description": "英洛华2026年11月04日接待1家机构调研。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261111-09"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
       "dimension": "market",
       "dimensionName": "市场",
       "date": "2026-11-10",
@@ -2673,6 +2757,18 @@
       "source": "新浪网",
       "sourceUrl": "http://finance.sina.com.cn/stock/aiassist/lr/2026-11-11/doc-iniyiiah2155704.shtml",
       "id": "act-20261110-10"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-11-10",
+      "title": "宁波韵升:11月10日获融资买入1686.02万元",
+      "description": "宁波韵升11月10日获融资买入额1686.02万元,融资偿还1403.94万元,融资净买入282.08万元。截至11月10日,融资余额4.63亿元。",
+      "source": "新浪证券-红岸工作室",
+      "sourceUrl": "http://baijiahao.baidu.com/s?id=1881517665353064230&wfr=spider&for=pc",
+      "id": "act-20261110-06"
     },
     {
       "company": "yunsheng",
@@ -3129,6 +3225,18 @@
       "source": "无",
       "sourceUrl": "",
       "id": "act-20261105-04"
+    },
+    {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-11-05",
+      "title": "中科三环:2026年11月05日披露公司于2026年11月04日接待1家机构调研",
+      "description": "中科三环2026年11月04日接待1家机构调研。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261105-07"
     },
     {
       "company": "yunsheng",
@@ -6521,6 +6629,20 @@
       "url": ""
     },
     {
+      "date": "2026-11-27",
+      "company": "行业",
+      "title": "镨钕镝铽涨合金稳",
+      "source": "中国铁合金在线",
+      "url": ""
+    },
+    {
+      "date": "2026-11-27",
+      "company": "行业",
+      "title": "稀土合金市场供大于求格局延续",
+      "source": "中国铁合金在线",
+      "url": ""
+    },
+    {
       "date": "2026-11-26",
       "company": "行业",
       "title": "稀土市场国内外价格极端分化",
@@ -6533,6 +6655,41 @@
       "title": "包头项目竣工",
       "source": "东方财富网",
       "url": ""
+    },
+    {
+      "date": "2026-11-26",
+      "company": "行业",
+      "title": "中国稀土价格指数报265.1点",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
+      "date": "2026-11-26",
+      "company": "行业",
+      "title": "稀土主流市场稳中有升",
+      "source": "中国铁合金在线",
+      "url": ""
+    },
+    {
+      "date": "2026-11-26",
+      "company": "行业",
+      "title": "稀土产品日报",
+      "source": "中国铁合金在线",
+      "url": ""
+    },
+    {
+      "date": "2026-11-26",
+      "company": "广晟有色",
+      "title": "广晟有色2024年年度报告",
+      "source": "无",
+      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600259&id=10830899"
+    },
+    {
+      "date": "2026-11-26",
+      "company": "赣州市稀土新材料及应用集群",
+      "title": "赣州市稀土新材料及应用集群企业亮相SMM IEMC 2026电机展",
+      "source": "上海有色网",
+      "url": "https://news.smm.cn/news/MTYF5R4JUZ7MC3VOCUPXWTKGXJML7PGVI6SM44I"
     },
     {
       "date": "2026-11-25",
@@ -6570,6 +6727,27 @@
       "url": ""
     },
     {
+      "date": "2026-11-25",
+      "company": "行业",
+      "title": "中国稀土价格指数报265.3点",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
+      "date": "2026-11-25",
+      "company": "行业",
+      "title": "镨钕涨镝铽稳",
+      "source": "中国铁合金在线",
+      "url": ""
+    },
+    {
+      "date": "2026-11-25",
+      "company": "中稀有色",
+      "title": "中稀有色对明年稀土市场行情持相对乐观态度",
+      "source": "自然资源部",
+      "url": ""
+    },
+    {
       "date": "2026-11-24",
       "company": "大地熊",
       "title": "大地熊:2026年半年度报告",
@@ -6581,6 +6759,20 @@
       "company": "金力永磁",
       "title": "金力永磁包头项目竣工",
       "source": "每日财经",
+      "url": ""
+    },
+    {
+      "date": "2026-11-24",
+      "company": "行业",
+      "title": "中西部能源公司赢得1200吨稀土磁体项目",
+      "source": "产业前沿",
+      "url": ""
+    },
+    {
+      "date": "2026-11-24",
+      "company": "行业",
+      "title": "印度煤炭公司被列为政府稀土磁体制造计划的L2投标人",
+      "source": "产业前沿",
       "url": ""
     },
     {
@@ -6624,6 +6816,27 @@
       "title": "业绩高增+稀土永磁+产业政策利好",
       "source": "新浪网",
       "url": "https://finance.sina.cn/2026-11-23/detail-inizszee2283658.d.html"
+    },
+    {
+      "date": "2026-11-23",
+      "company": "行业",
+      "title": "中国稀土价格指数报264.7点",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
+      "date": "2026-11-23",
+      "company": "正海磁材",
+      "title": "正海磁材单季净利创新高",
+      "source": "百家号",
+      "url": "http://baijiahao.baidu.com/s?id=1881843988875287694&wfr=spider&for=pc"
+    },
+    {
+      "date": "2026-11-23",
+      "company": "正海磁材",
+      "title": "正海磁材收到两封监管函",
+      "source": "百家号",
+      "url": ""
     },
     {
       "date": "2026-11-22",
@@ -6675,6 +6888,13 @@
       "url": ""
     },
     {
+      "date": "2026-11-21",
+      "company": "北方稀土",
+      "title": "北方稀土磁材公司高性能钕铁硼速凝合金项目蹄疾步稳",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
       "date": "2026-11-20",
       "company": "行业",
       "title": "2026年11月20日主要稀土产品价格",
@@ -6707,6 +6927,20 @@
       "company": "中国稀土",
       "title": "重组不确定性+股东减持+板块回调",
       "source": "新浪网",
+      "url": ""
+    },
+    {
+      "date": "2026-11-20",
+      "company": "行业",
+      "title": "中国稀土价格指数报262.7点",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
+      "date": "2026-11-20",
+      "company": "中科三环",
+      "title": "中科三环人形机器人暂未规模化量产",
+      "source": "产业前沿",
       "url": ""
     },
     {
@@ -6934,6 +7168,13 @@
       "url": ""
     },
     {
+      "date": "2026-11-18",
+      "company": "中国稀土行业协会",
+      "title": "中国稀土行业协会抛光材料分会年会召开",
+      "source": "中国稀土行业协会",
+      "url": ""
+    },
+    {
       "date": "2026-11-17",
       "company": "中国稀土",
       "title": "中国稀土跌停分析",
@@ -7022,6 +7263,20 @@
       "company": "行业",
       "title": "中稀有色看好明年稀土市场行情",
       "source": "自然资源部",
+      "url": ""
+    },
+    {
+      "date": "2026-11-17",
+      "company": "马来西亚",
+      "title": "马来西亚放宽对法国稀土出口",
+      "source": "人民网东南亚",
+      "url": ""
+    },
+    {
+      "date": "2026-11-17",
+      "company": "Aclara Metals",
+      "title": "Aclara在智利示范工厂生产镨钕金属",
+      "source": "腾讯网",
       "url": ""
     },
     {
@@ -7169,6 +7424,13 @@
       "company": "行业",
       "title": "Hastings完成泰国稀土厂交易",
       "source": "新浪财经",
+      "url": ""
+    },
+    {
+      "date": "2026-11-14",
+      "company": "华宏科技",
+      "title": "华宏科技稀土氧化物毛利率增长",
+      "source": "网易",
       "url": ""
     },
     {
@@ -7571,6 +7833,20 @@
       "url": ""
     },
     {
+      "date": "2026-11-12",
+      "company": "中科磁业",
+      "title": "中科磁业获融资买入376.60万元",
+      "source": "百家号",
+      "url": "http://baijiahao.baidu.com/s?id=1881434336560948611&wfr=spider&for=pc"
+    },
+    {
+      "date": "2026-11-12",
+      "company": "中科三环",
+      "title": "中科三环突现人形机器人新动向",
+      "source": "无",
+      "url": ""
+    },
+    {
       "date": "2026-11-11",
       "company": "中国稀土行业协会",
       "title": "日本稀土短缺蔓延 信越停接含镝磁体订单",
@@ -7779,6 +8055,13 @@
       "title": "业绩增长",
       "source": "百家号",
       "url": ""
+    },
+    {
+      "date": "2026-11-10",
+      "company": "有研新材",
+      "title": "有研新材2023年年度报告",
+      "source": "无",
+      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600206&id=9965666"
     },
     {
       "date": "2026-11-09",
