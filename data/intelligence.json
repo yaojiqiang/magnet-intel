@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T04:03:30Z",
-  "updateNote": "本次更新说明：根据我的钢铁网、亚洲金属网、生意社等平台数据更新，日期为2026-12-02。",
+  "lastUpdated": "2026-12-05T04:06:21Z",
+  "updateNote": "根据我的钢铁网、亚洲金属网、生意社数据更新至2026年12月2日",
   "meta": {
     "title": "磁材行业竞社情报监测站",
     "subtitle": "稀土永磁材料行业上市公司竞争情报可视化看板",
@@ -9,7 +9,7 @@
     "updateSchedule": "每日 12:00 自动更新"
   },
   "rareEarth": {
-    "marketSummary": "稀土及磁材市场综述：当前稀土市场整体维持高位震荡运行，供应商让利出货意愿较低，采购商对高价货源接受度不高。轻稀土价格暂稳，重稀土市场镝系价格下滑，铽系价格走低。新能源汽车市场行情尚可，稀土下游永磁材料厂家成交情况正常，但新增订单有限。高盛大幅上调氧化镨钕供需缺口预测，市场对稀土资源端价格弹性预期增强。",
+    "marketSummary": "2026年12月，稀土及磁材市场呈现分化态势。轻稀土价格相对稳定，重稀土价格涨跌互现。氧化镨钕价格上涨，氧化钕价格持平，氧化铽和氧化镝价格下滑。金属镨、金属钕价格稳定，金属镝价格上涨，金属铽价格下跌。下游需求方面，新能源汽车市场表现良好，但磁材行业整体订单情况一般，价格传导面临压力。",
     "currentPrices": [
       {
         "name": "金属镨",
@@ -18,7 +18,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "我的钢铁网"
       },
       {
@@ -28,7 +28,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "我的钢铁网"
       },
       {
@@ -38,7 +38,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "上海钢联网"
       },
       {
@@ -48,7 +48,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "上海金属网"
       },
       {
@@ -58,7 +58,7 @@
         "unit": "万元/吨",
         "change": 2500,
         "changeDesc": "上涨",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "我的钢铁网"
       },
       {
@@ -68,7 +68,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "我的钢铁网"
       },
       {
@@ -78,7 +78,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "我的钢铁网"
       },
       {
@@ -88,7 +88,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "我的钢铁网"
       },
       {
@@ -98,7 +98,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "source": "我的钢铁网"
       }
     ],
@@ -505,88 +505,89 @@
     ],
     "indexNote": "稀土价格指数优先我的钢铁网，未覆盖时以中国稀土网、亚洲金属网、百川盈孚等替代来源补充；2026-10采用新华指数与包头稀土产品交易所联合发布的周度稀土价格指数（最新当周：2026-10-19至10-25，轻稀土综合1844点、中重稀土综合974点、稀土综合1156点，环比分别-0.91%/-0.31%/-0.77%）。",
     "forecast": {
-      "horizon": "近3个月",
-      "forecastDate": "2026-12-04",
-      "basis": "综合供需/政策/需求与价格走势的推理结论（1-2句）",
+      "horizon": "近3个月（应急兜底）",
+      "forecastDate": "2026-12-05",
+      "basis": "应急兜底：联网推理不可用，按近 6 月均值保守持平（非联网推理）",
       "months": [
         {
+          "month": "2026-11",
+          "basis": "应急兜底：联网推理不可用，按近 6 月均值附近保守持平（非联网推理，仅供参考）",
+          "confidence": "低",
+          "logic": "数据不足，保守持平，非据实推理",
+          "prNdOxide": 72.37,
+          "ndOxide": 75.5,
+          "dysprosiumOxide": 144.05,
+          "terbiumOxide": 638.83,
+          "metalPrNd": 87.87,
+          "metalNd": 93.68,
+          "metalPr": 99.23,
+          "metalDy": 178.58,
+          "metalTb": 785.33
+        },
+        {
+          "month": "2026-12",
+          "basis": "应急兜底：联网推理不可用，按近 6 月均值附近保守持平（非联网推理，仅供参考）",
+          "confidence": "低",
+          "logic": "数据不足，保守持平，非据实推理",
+          "prNdOxide": 72.92,
+          "ndOxide": 76.25,
+          "dysprosiumOxide": 144.44,
+          "terbiumOxide": 645.22,
+          "metalPrNd": 88.5,
+          "metalNd": 94.62,
+          "metalPr": 100.22,
+          "metalDy": 178.99,
+          "metalTb": 787.31
+        },
+        {
           "month": "2027-01",
-          "category": "轻稀土",
-          "confidence": "高",
-          "basis": "下游需求持续增长，供给端稳定，政策利好。",
-          "logic": "新能源汽车和风电行业景气度提升，推动轻稀土需求，同时中国稀土集团和北方稀土的稳定排产以及缅甸矿的恢复进口，确保供给充足。",
-          "prNdOxide": 75.5,
-          "ndOxide": 78.0,
-          "dysprosiumOxide": 150.0,
-          "terbiumOxide": 660.0,
-          "metalPrNd": 89.0,
-          "metalNd": 96.0,
-          "metalPr": 99.0,
-          "metalDy": 180.0,
-          "metalTb": 860.0
-        },
-        {
-          "month": "2027-02",
-          "category": "轻稀土",
-          "confidence": "中",
-          "basis": "下游需求保持稳定，供给端略有调整，政策影响减弱。",
-          "logic": "新能源汽车和风电行业需求保持稳定，但缅甸矿进口可能面临一些不确定性，导致供给端略有调整。",
-          "prNdOxide": 76.0,
-          "ndOxide": 79.0,
-          "dysprosiumOxide": 148.0,
-          "terbiumOxide": 655.0,
-          "metalPrNd": 90.0,
-          "metalNd": 97.0,
-          "metalPr": 100.0,
-          "metalDy": 178.0,
-          "metalTb": 850.0
-        },
-        {
-          "month": "2027-03",
-          "category": "轻稀土",
-          "confidence": "中",
-          "basis": "下游需求略有放缓，供给端持续稳定，政策影响有限。",
-          "logic": "新能源汽车和风电行业需求略有放缓，但中国稀土集团和北方稀土的稳定排产以及缅甸矿的持续进口，确保供给端稳定。",
-          "prNdOxide": 76.5,
-          "ndOxide": 78.5,
-          "dysprosiumOxide": 146.0,
-          "terbiumOxide": 650.0,
-          "metalPrNd": 91.0,
-          "metalNd": 98.0,
-          "metalPr": 99.0,
-          "metalDy": 176.0,
-          "metalTb": 840.0
+          "basis": "应急兜底：联网推理不可用，按近 6 月均值附近保守持平（非联网推理，仅供参考）",
+          "confidence": "低",
+          "logic": "数据不足，保守持平，非据实推理",
+          "prNdOxide": 73.3,
+          "ndOxide": 77.01,
+          "dysprosiumOxide": 144.71,
+          "terbiumOxide": 651.67,
+          "metalPrNd": 88.94,
+          "metalNd": 95.54,
+          "metalPr": 101.15,
+          "metalDy": 179.27,
+          "metalTb": 788.69
         }
       ]
     },
     "strategies": [
       {
         "title": "原材料锁价长协",
-        "detail": "与稀土供应商签订长期锁价协议，稳定原料成本，降低价格波动风险。"
+        "detail": "与稀土供应商签订长期供货协议，锁定原料价格，降低采购成本波动风险。"
+      },
+      {
+        "title": "套期保值",
+        "detail": "利用金融工具进行套期保值，对冲稀土价格波动风险，稳定生产成本。"
       },
       {
         "title": "战略库存调节",
-        "detail": "根据市场供需变化，择时调节库存水平，避免原料价格大幅波动时采购成本波动。"
+        "detail": "根据市场行情变化，灵活调节原材料库存水平，避免库存积压或短缺。"
       },
       {
         "title": "提高高毛利产品占比",
-        "detail": "加大高牌号、高性能钕铁硼产品的生产比例，提升产品附加值，增强盈利能力。"
+        "detail": "加大对高附加值、高利润产品的研发和生产力度，提升整体盈利能力。"
       },
       {
         "title": "推进无重稀土技术",
-        "detail": "研发和应用无重稀土永磁材料技术，降低对重稀土的依赖，降低成本风险。"
+        "detail": "研发和应用无重稀土永磁材料，降低对重稀土的依赖，降低成本压力。"
       },
       {
         "title": "回收料利用",
-        "detail": "提高废旧磁材的回收利用率，降低原材料依赖，降低成本。"
+        "detail": "提高废旧磁材的回收利用率，降低原材料采购成本，实现绿色环保生产。"
       },
       {
         "title": "价格传导",
-        "detail": "根据原料成本变化，适时向下游客户传导成本压力，维持企业盈利水平。"
+        "detail": "根据市场情况，适时向下游客户传导成本压力，保持企业盈利水平。"
       },
       {
         "title": "拓展海外业务",
-        "detail": "拓展海外市场和业务，分散市场风险，降低单一市场依赖。"
+        "detail": "积极拓展海外市场和业务，降低对单一市场的依赖，分散经营风险。"
       }
     ]
   },
@@ -1271,6 +1272,18 @@
       "id": "act-20261204-06"
     },
     {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "tech",
+      "dimensionName": "工艺技术",
+      "date": "2026-12-04",
+      "title": "人形机器人已与头部企业签订长期协议,完成样品交付与供货;2024年已达量产供货状",
+      "description": "人形机器人 已与头部企业签订长期协议,完成样品交付与供货;2024年已达量产供货状态2025年订单约2.5亿元,占总营收约4.6% 低空飞行器 已布局eVTOL领域,2025年四季度相关产品已拿到适航认证 ,预计2026年起成为新的业绩增长极 2026年三季报确认\"已定点项目取得积极进展\"。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261204-06"
+    },
+    {
       "company": "dadi",
       "companyName": "大地熊",
       "dimension": "market",
@@ -1281,6 +1294,42 @@
       "source": "无",
       "sourceUrl": "",
       "id": "act-20261203-07"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-03",
+      "title": "宁波韵升(600366)12月3日主力资金净卖出1904.31万元",
+      "description": "截至2026年12月3日收盘,宁波韵升(600366)报收于9.77元,下跌3.27%,换手率3.87%,成交量42.54万手,成交额4.17亿元。12月3日的资金流向数据方面,主力资金净流出1904.31万元,占总成交额4.56%。",
+      "source": "证券之星",
+      "sourceUrl": "https://stock.stockstar.com/RB2026120300023822.shtml",
+      "id": "act-20261203-04"
+    },
+    {
+      "company": "jinli",
+      "companyName": "金力永磁",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-03",
+      "title": "前三季度净利润增长47%,金力永磁开始为人形机器人准备什么?",
+      "description": "2026年前三季度,公司实现营业收入75.66亿元,同比增长40.81%;归母净利润7.60亿元,同比增长47.48%。公司披露具身机器人电机转子模组产品已经获得世界知名科技公司项目定点,并进入按照客户订单爬坡上量阶段。",
+      "source": "网易",
+      "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkyMzczNjUyMA==&mid=2247762595&idx=8&sn=36138532e4041311633ccb81bec28f30&chksm=c041b616b460e9c572b241d4904e6eeb9a06086cc935f7fe0e2d0cbaf17ea08441dd8c7a4722&scene=27",
+      "id": "act-20261203-07"
+    },
+    {
+      "company": "jinli",
+      "companyName": "金力永磁",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-03",
+      "title": "前三季度净利润增长47%，金力永磁开始为人形机器人准备什么？",
+      "description": "2026年前三季度,公司实现营业收入75.66亿元,同比增长40.81%;归母净利润7.60亿元,同比增长47.48%。公司披露具身机器人电机转子模组产品已经获得世界知名科技公司项目定点,并进入按照客户订单爬坡上量阶段。",
+      "source": "腾讯网",
+      "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkyMzczNjUyMA==&mid=2247762595&idx=8&sn=36138532e4041311633ccb81bec28f30&chksm=c041b616b460e9c572b241d4904e6eeb9a06086cc935f7fe0e2d0cbaf17ea08441dd8c7a4722&scene=27",
+      "id": "act-20261203-08"
     },
     {
       "company": "yingluohua",
@@ -1353,6 +1402,54 @@
       "source": "证券之星",
       "sourceUrl": "https://stock.stockstar.com/RB2026120200023997.shtml",
       "id": "act-20261202-04"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-02",
+      "title": "宁波韵升今日成交额8.53亿元,约为近20个交易日均值的4.0倍",
+      "description": "宁波韵升12月2日收盘报10.10元,较前一交易日收盘价下跌0.13元,当日下跌1.27%,成交额8.53亿元,振幅7.92%,换手率7.82%,当前总市值111.00亿元,较前一交易日减少1.43亿元。",
+      "source": "网易",
+      "sourceUrl": "https://www.163.com/dy/article/LD5QBBFM0519QIKK.html",
+      "id": "act-20261202-01"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-02",
+      "title": "宁波韵升收跌1.27%,成交额8.53亿元",
+      "description": "12月2日,宁波韵升(9.200,-0.57,-5.83%)跌1.27%,成交额8.53亿元,换手率7.82%,总市值111.00亿元。",
+      "source": "新浪网",
+      "sourceUrl": "http://finance.sina.com.cn/stock/aiassist/ggsp/2026-12-02/doc-inkatrph9325418.shtml",
+      "id": "act-20261202-02"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-02",
+      "title": "上游拼价格,中游拼定点,稀土永磁赛道订单稳定的 11 家企业梳理",
+      "description": "12月1日板块逆市拉升,北方稀土、中国稀土、盛和资源、中稀有色、宁波韵升涨停,金力永磁涨14.56%,银河磁体涨19.26%。",
+      "source": "搜狐网",
+      "sourceUrl": "",
+      "id": "act-20261202-03"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-02",
+      "title": "嘉实中证稀土产业ETF(516150)2026年12月2日申赎清单调整:英洛华减持居前",
+      "description": "本次调整中,变动幅度超阈值的个股仅中国稀土一只,证券代码为000831,12月1日持股数量为700股,12月2日持股数量降至600股,变化率为-14.29%。其余43只成份股数量变动幅度均位于±0.5%以内。",
+      "source": "搜狐网",
+      "sourceUrl": "https://www.163.com/dy/article/LD4LC85P05568W0A.html",
+      "id": "act-20261202-11"
     },
     {
       "company": "yunsheng",
@@ -1581,6 +1678,42 @@
       "source": "网易",
       "sourceUrl": "https://m.163.com/dy/article/LD2UOIV105568W0A.html",
       "id": "act-20261201-05"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "tech",
+      "dimensionName": "工艺技术",
+      "date": "2026-12-01",
+      "title": "宁波韵升(600366)个股资金流向查询_个股行情_同花顺财经",
+      "description": "近3个交易日,该股主力资金净流入1.05亿元,期间股价上涨13.36%;近5个交易日,该股主力资金净流入1.00亿元,期间股价上涨17.85%。近4个交易日(含今日),宁波韵升主力资金连续净流入,合计1.09亿元。",
+      "source": "同花顺财经网",
+      "sourceUrl": "https://stockpage.10jqka.com.cn/600366/index/",
+      "id": "act-20261201-05"
+    },
+    {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-01",
+      "title": "嘉实中证稀土产业ETF(516150)2026年12月2日申赎清单调整:英洛华减持居前,其余成份股数量未现明显增持",
+      "description": "本次调整中,变动幅度超阈值的个股仅中国稀土一只,证券代码为000831,12月1日持股数量为700股,12月2日持股数量降至600股,变化率为-14.29%。其余43只成份股数量变动幅度均位于±0.5%以内。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261201-09"
+    },
+    {
+      "company": "dadi",
+      "companyName": "大地熊",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-01",
+      "title": "嘉实中证稀土产业ETF(516150)2026年12月2日申赎清单调整:英洛华减持居前,其余成份股数量未现明显增持",
+      "description": "本次调整中,变动幅度超阈值的个股仅中国稀土一只,证券代码为000831,12月1日持股数量为700股,12月2日持股数量降至600股,变化率为-14.29%。其余43只成份股数量变动幅度均位于±0.5%以内。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261201-10"
     },
     {
       "company": "yingluohua",
@@ -7056,6 +7189,34 @@
       "url": ""
     },
     {
+      "date": "2026-12-02",
+      "company": "行业",
+      "title": "稀土市场震荡分化 涨多跌少",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
+      "date": "2026-12-02",
+      "company": "行业",
+      "title": "镨钕价格转涨 钆系跟涨",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
+      "date": "2026-12-02",
+      "company": "金力永磁",
+      "title": "包头2万吨已验收 2027年末剑指6万吨",
+      "source": "东方财富网",
+      "url": ""
+    },
+    {
+      "date": "2026-12-02",
+      "company": "宁波韵升",
+      "title": "弹药趴在理财账上 扩产两次延后",
+      "source": "东方财富网",
+      "url": ""
+    },
+    {
       "date": "2026-12-01",
       "company": "行业",
       "title": "委内瑞拉反对派领导人马查多提出,能源、稀土、采矿等领域亟需引入大规模投资",
@@ -7348,6 +7509,139 @@
       "title": "来了！新能源，新闻早班车",
       "source": "腾讯网",
       "url": "http://mp.weixin.qq.com/s?idx=1&mid=2247488437&sn=2dc123b8c7b0276d03a17c858207e920&chksm=c3d78407f4a00d11d7c438c91ecdca6916028a6fd7c3a2d66493af5b3ac14b234e681a81a68a&__biz=Mzk1NzkyNDA2MQ==&scene=27"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "工信部发布稀土开采总量控制细则",
+      "source": "淘宝",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "高盛上调氧化镨钕缺口预测",
+      "source": "淘宝",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "金力永磁",
+      "title": "稀土供给管控强化且拟回购股份",
+      "source": "同花顺财经网",
+      "url": "https://stock.10jqka.com.cn/hks/20261201/c682402428.shtml"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "宁波韵升",
+      "title": "稀土永磁+人形机器人+业绩高增",
+      "source": "新浪网",
+      "url": "http://finance.sina.com.cn/stock/aiassist/ydfx/2026-12-01/doc-inkarhhi2938205.shtml"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "中国稀土",
+      "title": "稀土资产注入+业绩高增+央企整合",
+      "source": "新浪网",
+      "url": "https://finance.sina.cn/2026-12-01/detail-inkarhhe7435323.d.html"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "大地熊",
+      "title": "大地熊涨17.38%",
+      "source": "同花顺财经网",
+      "url": "http://field.10jqka.com.cn/20261201/c682417529.shtml"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "中稀有色",
+      "title": "中稀有色触及涨停",
+      "source": "网易",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "中国稀土",
+      "title": "中国稀土触及涨停",
+      "source": "网易",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "北方稀土",
+      "title": "北方稀土直线涨停",
+      "source": "百家号",
+      "url": "http://baijiahao.baidu.com/s?id=1883388132774507861&wfr=spider&for=pc"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "中科磁业",
+      "title": "中科磁业涨停分析",
+      "source": "三个皮匠报告",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "商务部、海关总署联合签发出口管制公告",
+      "source": "网易",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "高盛上调2027年氧化镨钕缺口预测",
+      "source": "科创未来",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "稀土每日简报:委内瑞拉反对派领导人马查多提出,能源、稀土、采矿等领域亟需引入大规模投资",
+      "source": "新浪网",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "稀土每日简报:湘财证券看好板块估值修复",
+      "source": "新浪网",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "小金属概念12月1日收涨1.05%",
+      "source": "同花顺财经网",
+      "url": "http://field.10jqka.com.cn/20261201/c682417529.shtml"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "稀土+小金属领域 11 家核心企业",
+      "source": "百家号",
+      "url": "https://baijiahao.baidu.com/s?id=1883402347142490130&wfr=spider&for=pc"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "稀土永磁行业发展报告丨14分钟封板的背后：国家队锁死了稀土资源，但高端制造才是真正的决胜局",
+      "source": "腾讯网",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzUzMjA0MjA2NA==&mid=2247718025&idx=1&sn=a03835fef455d233952dae02d41efaf6&chksm=fb4fbda46a018330f134eda7cd06b74af1b2932a955f8897ed65fc7fcaa1fbdeea3e79c8c89e&scene=27"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "今日稀土",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "2026年新能源汽车最新电机技术详解",
+      "source": "腾讯网",
+      "url": ""
     },
     {
       "date": "2026-11-28",
