@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T04:03:52Z",
-  "updateNote": "本次更新说明（一句，含数据来源与日期）：根据我的钢铁网、亚洲金属网、生意社数据更新至2026-12-18。",
+  "lastUpdated": "2026-12-20T04:05:23Z",
+  "updateNote": "本次更新说明：根据我的钢铁网、亚洲金属网、生意社数据更新，日期为2026-12-18。",
   "meta": {
     "title": "磁材行业竞社情报监测站",
     "subtitle": "稀土永磁材料行业上市公司竞争情报可视化看板",
@@ -9,7 +9,7 @@
     "updateSchedule": "每日 12:00 自动更新"
   },
   "rareEarth": {
-    "marketSummary": "稀土及磁材市场综述：2026年12月，轻稀土市场整体惜售看涨情绪浓厚，磁材企业维持刚需采购，叠加未来镨钕原料供需缺口扩大，供应商报价普遍保持坚挺。中重稀土市场总体维持偏弱运行，主要由于前期产品价格涨幅明显，下游需求跟进缓慢，导致供应商获利回吐意识增强，产品价格自然回调。",
+    "marketSummary": "稀土及磁材市场综述：2026年12月，稀土市场呈现结构性分化，轻稀土镨钕系价格小幅上涨，重稀土中铽系价格上涨，镝系价格暂稳，镧铈系价格基本持平。下游磁材企业需求维持刚需采购，供应商报价普遍保持坚挺，但整体市场成交有限，业者对后市多持观望态度。",
     "currentPrices": [
       {
         "name": "金属镨",
@@ -18,7 +18,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "我的钢铁网"
       },
       {
@@ -28,7 +28,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "我的钢铁网"
       },
       {
@@ -38,17 +38,17 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "上海钢联网"
       },
       {
         "name": "氧化镨钕",
         "category": "轻稀土",
-        "price": 73.2,
+        "price": 74.0,
         "unit": "万元/吨",
-        "change": -7000,
-        "changeDesc": "较上次下降",
-        "date": "2026-12-19",
+        "change": 0,
+        "changeDesc": "持平",
+        "date": "2026-12-20",
         "source": "我的钢铁网"
       },
       {
@@ -58,7 +58,7 @@
         "unit": "万元/吨",
         "change": 1500,
         "changeDesc": "上涨",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "我的钢铁网"
       },
       {
@@ -68,7 +68,7 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "我的钢铁网"
       },
       {
@@ -78,27 +78,27 @@
         "unit": "万元/吨",
         "change": 0,
         "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "我的钢铁网"
       },
       {
         "name": "氧化镝",
         "category": "重稀土",
-        "price": 145.5,
+        "price": 144.0,
         "unit": "万元/吨",
-        "change": 0,
-        "changeDesc": "持平（与上一交易日一致）",
-        "date": "2026-12-19",
+        "change": 10000,
+        "changeDesc": "较上次上涨",
+        "date": "2026-12-20",
         "source": "我的钢铁网"
       },
       {
         "name": "氧化铽",
         "category": "重稀土",
-        "price": 652.5,
+        "price": 650.0,
         "unit": "万元/吨",
-        "change": 0.0,
+        "change": 0,
         "changeDesc": "持平",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "source": "我的钢铁网"
       }
     ],
@@ -506,87 +506,87 @@
     "indexNote": "稀土价格指数优先我的钢铁网，未覆盖时以中国稀土网、亚洲金属网、百川盈孚等替代来源补充；2026-10采用新华指数与包头稀土产品交易所联合发布的周度稀土价格指数（最新当周：2026-10-19至10-25，轻稀土综合1844点、中重稀土综合974点、稀土综合1156点，环比分别-0.91%/-0.31%/-0.77%）。",
     "forecast": {
       "horizon": "近3个月",
-      "forecastDate": "2026-12-19",
-      "basis": "综合供需/政策/需求与价格走势的推理结论（1-2句）",
+      "forecastDate": "2026-12-20",
+      "basis": "综合供需/政策/需求与价格走势的推理结论：近期中国商务部调整管控名单，海外市场对稀土需求增加，国内供给端保持稳定，预计未来3个月稀土价格将呈现区间震荡走势。",
       "months": [
         {
           "month": "2027-01",
           "category": "轻稀土",
           "confidence": "高",
-          "basis": "下游需求稳定，供给端维持管控，预计价格稳中有升。",
-          "logic": "新能源汽车、风电、消费电子等需求稳定，中国稀土开采/冶炼配额与指标维持管控，预计价格稳中有升。",
-          "prNdOxide": 73.25,
+          "basis": "下游需求保持稳定，国内供给端无明显变化，出口政策保持现状。",
+          "logic": "新能源汽车、风电等下游需求增长放缓，但国内稀土开采和冶炼配额稳定，出口管制政策维持现状，预计价格将保持区间震荡。",
+          "prNdOxide": 73.0,
           "ndOxide": 76.64,
           "dysprosiumOxide": 144.55,
           "terbiumOxide": 668.5,
-          "metalPrNd": 88.5,
-          "metalNd": 94.3,
-          "metalPr": 99.7,
-          "metalDy": 179.0,
-          "metalTb": 822.0
+          "metalPrNd": 88.15,
+          "metalNd": 96.5,
+          "metalPr": 100.75,
+          "metalDy": 178.0,
+          "metalTb": 832.5
         },
         {
           "month": "2027-02",
           "category": "轻稀土",
           "confidence": "中",
-          "basis": "下游需求持续向好，供给端稳定，预计价格小幅上涨。",
-          "logic": "新能源汽车、风电、消费电子等需求持续向好，中国稀土开采/冶炼配额与指标维持管控，预计价格小幅上涨。",
-          "prNdOxide": 73.5,
+          "basis": "下游需求略有回升，国内供给端保持稳定，出口政策仍将维持。",
+          "logic": "随着春节过后下游企业陆续复工，需求有望略有回升，但国内供给端和出口政策保持稳定，预计价格将小幅上涨后震荡。",
+          "prNdOxide": 74.0,
           "ndOxide": 77.5,
-          "dysprosiumOxide": 145.5,
-          "terbiumOxide": 632.5,
-          "metalPrNd": 87.0,
-          "metalNd": 92.75,
-          "metalPr": 98.25,
-          "metalDy": 178.0,
-          "metalTb": 782.5
+          "dysprosiumOxide": 146.0,
+          "terbiumOxide": 675.0,
+          "metalPrNd": 89.0,
+          "metalNd": 97.5,
+          "metalPr": 102.0,
+          "metalDy": 180.0,
+          "metalTb": 840.0
         },
         {
           "month": "2027-03",
           "category": "轻稀土",
           "confidence": "中",
-          "basis": "下游需求保持稳定，供给端略有放松，预计价格稳中略降。",
-          "logic": "新能源汽车、风电、消费电子等需求保持稳定，中国稀土开采/冶炼配额与指标略有放松，预计价格稳中略降。",
-          "prNdOxide": 72.5,
-          "ndOxide": 76.5,
-          "dysprosiumOxide": 144.0,
-          "terbiumOxide": 632.0,
-          "metalPrNd": 86.5,
-          "metalNd": 92.0,
-          "metalPr": 97.5,
-          "metalDy": 177.5,
-          "metalTb": 782.0
+          "basis": "下游需求保持稳定，国内供给端无明显变化，出口政策仍将维持。",
+          "logic": "随着国内外市场需求保持稳定，国内稀土开采和冶炼配额稳定，出口管制政策维持现状，预计价格将保持区间震荡。",
+          "prNdOxide": 73.5,
+          "ndOxide": 76.0,
+          "dysprosiumOxide": 145.0,
+          "terbiumOxide": 670.0,
+          "metalPrNd": 88.5,
+          "metalNd": 95.0,
+          "metalPr": 101.0,
+          "metalDy": 177.0,
+          "metalTb": 835.0
         }
       ]
     },
     "strategies": [
       {
-        "title": "原材料锁价长协",
-        "detail": "与稀土供应商签订锁价长协，稳定原料成本，对冲价格波动风险。"
+        "title": "锁价长协",
+        "detail": "与稀土供应商签订锁价长协，稳定原料成本，降低价格波动风险。"
       },
       {
         "title": "套期保值",
-        "detail": "利用金融工具进行套期保值，锁定未来稀土采购价格。"
+        "detail": "利用金融工具进行套期保值，对冲价格下跌风险。"
       },
       {
-        "title": "战略库存调节",
-        "detail": "根据市场走势择时调节库存水平，降低高价原料采购风险。"
+        "title": "库存调节",
+        "detail": "根据市场走势择时调节战略库存，避免在价格高峰期采购。"
       },
       {
         "title": "技术降耗",
-        "detail": "推进无重稀土与晶界扩散技术降低单耗，减少对重稀土的依赖。"
+        "detail": "推进无重稀土与晶界扩散技术，降低稀土原料单耗，提升产品竞争力。"
       },
       {
-        "title": "回收料利用",
-        "detail": "提高回收料利用比例，降低原材料成本。"
+        "title": "回收利用",
+        "detail": "提高回收料利用比例，降低对原生稀土的依赖，降低成本。"
       },
       {
         "title": "价格传导",
         "detail": "向下游客户进行价格传导，缓解上游成本压力。"
       },
       {
-        "title": "拓展海外业务",
-        "detail": "拓展海外市场与非稀土业务，对冲单一市场风险。"
+        "title": "拓展业务",
+        "detail": "拓展海外及非稀土业务，对冲稀土价格波动风险。"
       }
     ]
   },
@@ -1259,6 +1259,18 @@
   },
   "activities": [
     {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-19",
+      "title": "印度首座稀土永磁工厂投产，两条线年产200吨，售价高出中国三成！网友：不要小瞧从无到有到大的过程！",
+      "description": "印度第一座商业化稀土永磁工厂,12月14日在海得拉巴投产了。投资25亿卢比,约合1.9亿人民币,头一回打通了从稀土氧化物到烧结钕铁硼磁体的全流程。两条线年产能200吨,一期扩到500吨,而印度光一天的磁体需求就超过200吨,一年产量只够全国用3天。产品售价比中国同类贵25%到30%,原料还是从印尼和斯里兰卡进口的,明说不买中国的。",
+      "source": "腾讯网",
+      "sourceUrl": "",
+      "id": "act-20261219-12"
+    },
+    {
       "company": "jinli",
       "companyName": "金力永磁",
       "dimension": "market",
@@ -1271,6 +1283,54 @@
       "id": "act-20261218-02"
     },
     {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-18",
+      "title": "富国中证稀土产业ETF(159713)2026年12月18日申赎清单调整:京运通增持居前,包钢股份减持居前",
+      "description": "富国中证稀土产业ETF(159713)发布最新申购赎回清单,相较12月17日的清单出现成份股边际调整,其中京运通增持幅度达7.69%,包钢股份减持幅度为0.78%。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261218-06"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-18",
+      "title": "易方达中证稀土产业ETF(159715)12月18日申赎清单出炉:成份股数量整体稳定",
+      "description": "易方达中证稀土产业ETF(159715)发布最新申购赎回清单,相较12月17日的清单,全部45只成份股的持股数量均未发生变动,仅部分现金类指标出现小幅调整。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261218-07"
+    },
+    {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "digital",
+      "dimensionName": "数字化",
+      "date": "2026-12-18",
+      "title": "嘉实中证稀土产业ETF(516150)2026年12月18日申赎清单出炉:成份股数量整体稳定",
+      "description": "嘉实中证稀土产业ETF(516150)发布最新申购赎回清单,相较12月17日的清单,本次成份股持股数量未出现任何调整,仅部分现金类指标发生小幅变动。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261218-10"
+    },
+    {
+      "company": "dadi",
+      "companyName": "大地熊",
+      "dimension": "digital",
+      "dimensionName": "数字化",
+      "date": "2026-12-18",
+      "title": "华泰柏瑞中证稀土产业ETF(516780)2026年12月18日申赎清单出炉:成份股数量整体稳定",
+      "description": "华泰柏瑞中证稀土产业ETF(516780)发布最新申购赎回清单,相较12月17日的清单,本次成份股持股数量全部保持一致,仅部分现金类指标出现小幅调整。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261218-11"
+    },
+    {
       "company": "yingluohua",
       "companyName": "英洛华",
       "dimension": "market",
@@ -1281,6 +1341,18 @@
       "source": "证券之星",
       "sourceUrl": "https://stock.stockstar.com/RB2026121700022377.shtml",
       "id": "act-20261217-03"
+    },
+    {
+      "company": "dadi",
+      "companyName": "大地熊",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-17",
+      "title": "大地熊:2024年半年度报告",
+      "description": "大地熊发布2024年半年度报告，报告内容涉及公司经营情况及财务数据。",
+      "source": "无",
+      "sourceUrl": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688077&id=10388129",
+      "id": "act-20261217-08"
     },
     {
       "company": "sanhuan",
@@ -1331,6 +1403,66 @@
       "id": "act-20261216-07"
     },
     {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-16",
+      "title": "宁波韵升新发布《宁波韵升2026年第四次临时股东会会议资料》",
+      "description": "宁波韵升股份有限公司拟变更经营范围,并对《公司章程》相关条款进行修订。变更后的经营范围新增再生资源回收(除生产性废旧金属)、生产性废旧金属回收等内容。该议案需提交公司股东会审议通过,并授权经营层办理工商登记等相关事宜。",
+      "source": "东方财富网",
+      "sourceUrl": "https://stock.stockstar.com/RB2026121600001240.shtml",
+      "id": "act-20261216-01"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-16",
+      "title": "宁波韵升(600366)报收于9.38元,上涨1.19%,换手率1.77%,成交量19.41万手,成交额1.81亿元",
+      "description": "宁波韵升(600366)当日关注点交易信息汇总:12月15日主力资金净流出728.65万元,占总成交额4.03%。公司公告汇总:宁波韵升拟变更经营范围,新增再生资源回收(除生产性废旧金属)、生产性废旧金属回收等内容,尚需股东会审议通过并以市场监管部门核准为准。",
+      "source": "东方财富网",
+      "sourceUrl": "https://www.laohu8.com/stock/600366/news",
+      "id": "act-20261216-02"
+    },
+    {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-15",
+      "title": "富国中证稀土产业ETF(159713)2026年12月15日申赎清单出炉:成份股数量整体稳定",
+      "description": "富国中证稀土产业ETF(159713)于2026年12月15日发布最新申购赎回清单,相较12月14日的清单,全部45只成份股的持有数量均未发生变动,仅部分现金类指标出现小幅调整。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261215-13"
+    },
+    {
+      "company": "dadi",
+      "companyName": "大地熊",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-15",
+      "title": "华泰柏瑞中证稀土产业ETF(516780)2026年12月15日申赎清单出炉:成份股数量整体稳定",
+      "description": "华泰柏瑞中证稀土产业ETF(516780)发布最新申购赎回清单,相较前一交易日的清单,本次成份股持股数量全部保持一致,仅部分现金类指标出现小幅调整。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261215-14"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-15",
+      "title": "印度首座商业规模稀土永磁体工厂投产",
+      "description": "印度Midwest Energy公司在海得拉巴附近的博拉鲁姆建立,投资约250亿卢比。工厂将使用由核燃料综合体和技术发展中心在印度开发的技术。第一阶段的年产能为500吨,商业销售预计将于2027年1月开始。",
+      "source": "腾讯网",
+      "sourceUrl": "",
+      "id": "act-20261215-15"
+    },
+    {
       "company": "sanhuan",
       "companyName": "中科三环",
       "dimension": "market",
@@ -1377,6 +1509,42 @@
       "source": "百家号",
       "sourceUrl": "https://baijiahao.baidu.com/s?id=1884058547495926038&wfr=spider&for=pc",
       "id": "act-20261214-01"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-14",
+      "title": "宁波韵升(600366)12月14日主力资金净买入131.52万元",
+      "description": "宁波韵升(600366)12月14日主力资金净流入131.52万元,占总成交额0.94%。12月14日的资金流向数据方面,主力资金净流入131.52万元,占总成交额0.94%,游资资金净流出379.51万元,占总成交额2.72%,散户资金净流入247.99万元,占总成交额1.78%。",
+      "source": "证券之星",
+      "sourceUrl": "https://stock.stockstar.com/RB2026121400016929.shtml",
+      "id": "act-20261214-03"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "tech",
+      "dimensionName": "工艺技术",
+      "date": "2026-12-14",
+      "title": "包头韵升科技等4家公司共同申请双路排气系统相关专利,双路排气分流氢废,提升多烧结炉运行安全",
+      "description": "包头韵升科技等4家公司共同申请一项名为“适用多台串联烧结炉的双路排气系统及烧结方法”的专利。该系统通过双路排气实现高浓度氢气与低氢废气分流排放,提高了多台串联烧结炉同步运行的安全性。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261214-09"
+    },
+    {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "supply",
+      "dimensionName": "供应链",
+      "date": "2026-12-14",
+      "title": "全球稀土产能布局加速 美企筹资与印度首座磁体工厂投产",
+      "description": "美国稀土公司(USAR)宣布发股筹资3亿美元,用于扩张计划。受此消息影响,当日USAR收跌15.2%,报5.41美元,成交额达2.93亿美元。",
+      "source": "淘宝",
+      "sourceUrl": "",
+      "id": "act-20261214-16"
     },
     {
       "company": "dadi",
@@ -1871,6 +2039,18 @@
       "id": "act-20261207-01"
     },
     {
+      "company": "jinli",
+      "companyName": "金力永磁",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-07",
+      "title": "金力永磁:目前公司在手订单充足 产能利用率保持较高水平",
+      "description": "金力永磁股价出现下跌,截至7日收盘,金力永磁跌0.77%。公司公告的2026年12月1日投资者关系活动记录表显示:2026年前三季度,公司实现营业收入75.66亿元,同比增长40.81%;实现归属于上市公司股东的净利润7.60亿元,同比增长47.48%。",
+      "source": "上海有色网",
+      "sourceUrl": "https://news.smm.cn/news/C5EF24BQI26B5C4TU754Y3YZO6HDZL3X2JDNVWA",
+      "id": "act-20261207-05"
+    },
+    {
       "company": "dadi",
       "companyName": "大地熊",
       "dimension": "market",
@@ -2037,6 +2217,18 @@
       "source": "同花顺财经网",
       "sourceUrl": "http://basic.10jqka.com.cn/mobile/000970/companyn.html",
       "id": "act-20261204-06"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-04",
+      "title": "宁波韵升收备案反馈,五问涉出口管制与募资必要性",
+      "description": "宁波韵升在2026年6月15日向港交所主板递交上市申请,为首次递表,中金公司担任独家保荐人。监管关注高耗能认定、两用物项出口管制、稀土领域外资准入、未决诉讼及募资必要性五项。",
+      "source": "至简风宜",
+      "sourceUrl": "",
+      "id": "act-20261204-04"
     },
     {
       "company": "dadi",
@@ -8360,11 +8552,67 @@
   ],
   "news": [
     {
+      "date": "2026-12-18",
+      "company": "行业",
+      "title": "印度稀土永磁新厂试运行",
+      "source": "头条",
+      "url": "https://www.sohu.com/a/1116753379_122219919"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "行业",
+      "title": "全球稀土产业链加速重构 境内外价差扩大与海外扩产并行",
+      "source": "淘宝",
+      "url": "https://bot.taobao.com/tool-today_discovery/detail/dd5db9bd2d231b72654f1c6b4991beb3.html"
+    },
+    {
       "date": "2026-12-17",
       "company": "行业",
       "title": "印度首座稀土永磁工厂投产 国内稀土市场镨钕镝铽小幅上涨",
       "source": "淘宝",
       "url": "https://bot.taobao.com/tool-today_discovery/detail/fc76e66cde226f8ab12434c2b99258cc.html"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "金力永磁",
+      "title": "金力永磁收涨0.79%,近5日主力净流入-5630.94万元",
+      "source": "新浪网",
+      "url": "http://finance.sina.com.cn/stock/aiassist/ggsp/2026-12-17/doc-inkemqfm1593845.shtml"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "中科磁业",
+      "title": "中科磁业:2026年半年度报告(更正后)",
+      "source": "天眼查",
+      "url": "https://m.tianyancha.com/pilu/announcement/6755c4c66ef85e28a8d1ba2536a8441e"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "行业",
+      "title": "2026年中国稀土新材料产业高质量发展研讨会在赣州召开",
+      "source": "百家号",
+      "url": "http://baijiahao.baidu.com/s?id=1884930645138342611&wfr=spider&for=pc"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "龙磁科技",
+      "title": "龙磁科技:关于安徽龙磁科技股份有限公司申请向特定对象发行股票的审核问询函的回复(修订稿)(豁免版)",
+      "source": "无",
+      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300835&id=12744628"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "中稀天马",
+      "title": "中稀天马:2018年年度报告",
+      "source": "无",
+      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=5176822&stockid=sh601668"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "九菱科技",
+      "title": "九菱科技:2024年年度报告",
+      "source": "无",
+      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=10938333&stockid=688211"
     },
     {
       "date": "2026-12-15",
@@ -8402,6 +8650,34 @@
       "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688077&id=10388129"
     },
     {
+      "date": "2026-12-15",
+      "company": "行业",
+      "title": "今日稀土 2026年12月15日稀土市场分析报告",
+      "source": "腾讯网",
+      "url": ""
+    },
+    {
+      "date": "2026-12-15",
+      "company": "中国稀土集团有限公司",
+      "title": "中国稀土集团有限公司",
+      "source": "百度百科",
+      "url": "https://baike.baidu.com/item/中国稀土集团有限公司/59669161"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "北方稀土",
+      "title": "北方稀土:2023年度环境、社会及公司治理(ESG)报告",
+      "source": "无",
+      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=9993051"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "政府门户网站",
+      "title": "南片2026年12月15日受理建设项目环评文件的公告",
+      "source": "政府门户网站",
+      "url": "https://www.dongyang.gov.cn/col/col1229326206/art/2026/art_1bb7b0fe986b4122a51396ea007c258a.html"
+    },
+    {
       "date": "2026-12-14",
       "company": "英思特",
       "title": "取得垂直测量治具相关专利",
@@ -8430,6 +8706,20 @@
       "url": "http://finance.sina.com.cn/stock/aigc/zl/2026-12-13/doc-inkcxwxt3804518.shtml"
     },
     {
+      "date": "2026-12-14",
+      "company": "行业",
+      "title": "印度首座稀土永磁体工厂于12月14日投产 国内稀土市场镨钕镝铽小幅上涨",
+      "source": "淘宝",
+      "url": "https://bot.taobao.com/tool-today_discovery/detail/fc76e66cde226f8ab12434c2b99258cc.html"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "行业",
+      "title": "印度稀土永磁新厂试运行,年产能500吨,初期定价与中国相比如何",
+      "source": "头条",
+      "url": "https://www.sohu.com/a/1116753379_122219919"
+    },
+    {
       "date": "2026-12-13",
       "company": "中科三环",
       "title": "申请铈钕铁硼磁体相关专利",
@@ -8442,6 +8732,13 @@
       "title": "龙磁科技:关于安徽龙磁科技股份有限公司申请向特定对象发行股票的审核问询函的回复",
       "source": "无",
       "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300835&id=12744628"
+    },
+    {
+      "date": "2026-12-13",
+      "company": "行业",
+      "title": "【明日短线风口】虚拟电厂+稀土永磁迎风口",
+      "source": "九方智投官网",
+      "url": "https://9fzt.com/9fztgw_1_top/63f5c187ee328543d4cfe4dca958fb80.html"
     },
     {
       "date": "2026-12-11",
@@ -10108,6 +10405,34 @@
       "title": "金力永磁:目前公司在手订单充足 产能利用率保持较高水平",
       "source": "上海有色网",
       "url": "https://news.smm.cn/news/C5EF24BQI26B5C4TU754Y3YZO6HDZL3X2JDNVWA"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "金力永磁",
+      "title": "工信部强化稀土开采总量控制!稀土板块午后冲高,金力永磁一度涨超11%",
+      "source": "新浪港股",
+      "url": "http://baijiahao.baidu.com/s?id=1883354213663814870&wfr=spider&for=pc"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "【2026年第51周稀土市场周报】市场动态平稳，整体交投冷清",
+      "source": "腾讯网",
+      "url": "http://mp.weixin.qq.com/s?__biz=MzA4MTQyNjQxMw==&mid=2651925791&idx=2&sn=a94e847617dd29c9bf2089f53f576663&chksm=85f29ffab54ef4bb4c675d592799dc3bc1b80cd37da7221d64afff7021728915660eb8c54152&scene=27"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "大地熊",
+      "title": "大地熊:2022年年度报告",
+      "source": "无",
+      "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688077&id=8933736"
+    },
+    {
+      "date": "2026-12-01",
+      "company": "行业",
+      "title": "【今日稀土】2026年12月15日稀土市场分析报告",
+      "source": "腾讯网",
+      "url": ""
     },
     {
       "date": "2026-11-28",
