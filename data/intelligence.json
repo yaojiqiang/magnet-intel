@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T04:04:13Z",
-  "updateNote": "本次更新说明（生意社，日期：2026-12-23 17:16:04）",
+  "lastUpdated": "2026-12-27T04:03:39Z",
+  "updateNote": "本次更新说明：根据上海钢联网（日期：2026-12-09 12:02:09）和生意社（日期：2026-12-18 16:38:00）数据更新，金属镨、金属钕、金属镨钕、氧化镨钕、氧化钕、金属镝、金属铽、氧化镝、氧化铽价格，日期更新为2026-12-21。",
   "meta": {
     "title": "磁材行业竞社情报监测站",
     "subtitle": "稀土永磁材料行业上市公司竞争情报可视化看板",
@@ -9,7 +9,7 @@
     "updateSchedule": "每日 12:00 自动更新"
   },
   "rareEarth": {
-    "marketSummary": "2026年12月，国内稀土市场呈现结构性分化，轻稀土价格窄幅上涨，重稀土价格持续下滑。下游磁材企业采购需求一般，市场观望情绪较浓。受全球地缘政治影响，稀土反制预期升温，海外中重稀土价格持续抬升。",
+    "marketSummary": "稀土及磁材市场综述：2026年12月，稀土市场整体呈现弱稳运行、窄幅震荡格局。轻稀土市场方面，镨钕价格先涨后跌，下游需求虽有刚性支撑，但询价不多，供应商出货意愿较强，价格上涨受到抑制。中重稀土市场方面，总体维持弱稳整理，产品价格持续下跌，下游逢低采购欲望不高，生产成本支撑较强，持货商降价出货意愿不强。高盛将2027年全球氧化镨钕供应缺口预测上调至6900吨，预计市场连续五年供不应求，电动汽车用磁体需求持续增长，冶炼分离仍是制约供应增长的主要瓶颈。",
     "currentPrices": [
       {
         "name": "金属镨",
@@ -506,19 +506,19 @@
     "indexNote": "稀土价格指数优先我的钢铁网，未覆盖时以中国稀土网、亚洲金属网、百川盈孚等替代来源补充；2026-10采用新华指数与包头稀土产品交易所联合发布的周度稀土价格指数（最新当周：2026-10-19至10-25，轻稀土综合1844点、中重稀土综合974点、稀土综合1156点，环比分别-0.91%/-0.31%/-0.77%）。",
     "forecast": {
       "horizon": "近3个月",
-      "forecastDate": "2026-12-26",
-      "basis": "综合供需/政策/需求与价格走势的推理结论，近期稀土价格稳定，但受下游需求、供给端政策及国际形势影响，未来3个月价格或有小幅波动。",
+      "forecastDate": "2026-12-27",
+      "basis": "综合研判下游需求、供给端、政策与贸易、库存与基差、宏观与汇率、季节性等多因子，预测未来3个月稀土品类月均价走势。",
       "months": [
         {
           "month": "2027-01",
           "category": "轻稀土",
-          "confidence": "中",
-          "basis": "下游新能源汽车、风电等领域需求稳定，但出口管制政策不确定性增加。",
-          "logic": "受美国芯片法案影响，中国可能加大稀土出口管制，轻稀土价格或受支撑。",
+          "confidence": "高",
+          "basis": "下游需求持续增长，供给端保持稳定，政策环境无明显变化。",
+          "logic": "新能源汽车和消费电子需求稳定，稀土价格预计保持震荡。",
           "prNdOxide": 73.0,
-          "ndOxide": 77.0,
-          "dysprosiumOxide": 145.0,
-          "terbiumOxide": 677.5,
+          "ndOxide": 76.64,
+          "dysprosiumOxide": 144.55,
+          "terbiumOxide": 668.5,
           "metalPrNd": 88.15,
           "metalNd": 96.5,
           "metalPr": 100.75,
@@ -529,68 +529,68 @@
           "month": "2027-02",
           "category": "轻稀土",
           "confidence": "中",
-          "basis": "下游需求持续稳定，但国际形势不确定性增加，可能影响出口。",
-          "logic": "美国芯片法案生效及中国稀土出口管制政策延长，轻稀土价格或保持稳定。",
-          "prNdOxide": 73.25,
-          "ndOxide": 76.64,
-          "dysprosiumOxide": 144.55,
-          "terbiumOxide": 668.5,
-          "metalPrNd": 88.5,
-          "metalNd": 94.3,
-          "metalPr": 99.7,
-          "metalDy": 179.0,
-          "metalTb": 822.0
+          "basis": "下游需求略有回升，供给端受环保政策影响，政策环境存在不确定性。",
+          "logic": "环保政策可能导致供给端短期受限，稀土价格预计小幅上涨。",
+          "prNdOxide": 74.0,
+          "ndOxide": 77.0,
+          "dysprosiumOxide": 146.0,
+          "terbiumOxide": 680.0,
+          "metalPrNd": 90.0,
+          "metalNd": 98.0,
+          "metalPr": 102.0,
+          "metalDy": 180.0,
+          "metalTb": 840.0
         },
         {
           "month": "2027-03",
           "category": "轻稀土",
           "confidence": "中",
-          "basis": "下游需求预期增长，但出口管制政策仍需关注。",
-          "logic": "中国稀土出口管制政策延长，且下游需求预期增长，轻稀土价格或有小幅上涨。",
-          "prNdOxide": 73.5,
-          "ndOxide": 77.0,
-          "dysprosiumOxide": 144.0,
-          "terbiumOxide": 665.0,
-          "metalPrNd": 89.0,
+          "basis": "下游需求保持稳定，供给端逐步恢复，政策环境仍需关注。",
+          "logic": "供给端逐步恢复，稀土价格预计小幅回落至稳定区间。",
+          "prNdOxide": 72.0,
+          "ndOxide": 75.0,
+          "dysprosiumOxide": 145.0,
+          "terbiumOxide": 670.0,
+          "metalPrNd": 88.0,
           "metalNd": 95.0,
-          "metalPr": 100.0,
-          "metalDy": 178.0,
-          "metalTb": 815.0
+          "metalPr": 99.0,
+          "metalDy": 177.0,
+          "metalTb": 830.0
         }
       ]
     },
     "strategies": [
       {
         "title": "原材料锁价长协",
-        "detail": "与稀土供应商签订长期锁价协议，稳定原料成本，降低价格波动风险。"
+        "detail": "与稀土供应商签订长期锁价协议，锁定关键原材料价格，降低成本波动风险，保障生产稳定。"
       },
       {
         "title": "套期保值",
-        "detail": "利用金融工具对冲稀土价格波动风险，保障经营稳定性。"
+        "detail": "利用金融工具进行套期保值操作，对冲稀土价格波动风险，稳定企业财务状况。"
       },
       {
         "title": "战略库存调节",
-        "detail": "根据市场供需变化，适时调节库存水平，应对价格波动。"
+        "detail": "根据市场趋势和价格波动，灵活调节原材料库存水平，避免库存积压或短缺。"
       },
       {
         "title": "提高高毛利产品占比",
-        "detail": "优化产品结构，增加高附加值产品比例，提升盈利能力。"
+        "detail": "优化产品结构，提高高附加值、高毛利产品占比，增强企业盈利能力。"
       },
       {
         "title": "推进无重稀土技术",
-        "detail": "研发推广无重稀土永磁材料，降低对重稀土的依赖，降低成本。"
+        "detail": "研发和应用无重稀土或低重稀土配方技术，降低对重稀土的依赖，降低成本。"
       },
       {
         "title": "回收料利用",
-        "detail": "提高废旧磁材回收利用率，降低原材料依赖，降低成本。"
+        "detail": "提高废旧稀土材料的回收利用率，降低原材料采购成本，实现资源循环利用。"
       },
       {
         "title": "价格传导",
-        "detail": "根据市场情况，适时向下游客户传导成本压力，维持利润空间。"
+        "detail": "根据原材料成本变化，适时向下游客户传导成本压力，维持企业利润空间。"
       },
       {
         "title": "拓展海外业务",
-        "detail": "开拓海外市场，分散风险，对冲国内市场波动。"
+        "detail": "积极拓展海外市场和业务，降低对单一市场的依赖，分散经营风险。"
       }
     ]
   },
@@ -1263,6 +1263,18 @@
   },
   "activities": [
     {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-26",
+      "title": "宁波韵升:股东会审议通过《关于变更经营范围及修订〈公司章程〉的议案》",
+      "description": "宁波韵升股东会审议通过《关于变更经营范围及修订〈公司章程〉的议案》。",
+      "source": "百家号",
+      "sourceUrl": "https://baijiahao.baidu.com/s?id=1885548806979497977&wfr=spider&for=pc",
+      "id": "act-20261226-11"
+    },
+    {
       "company": "sanhuan",
       "companyName": "中科三环",
       "dimension": "market",
@@ -1297,6 +1309,54 @@
       "source": "新浪网",
       "sourceUrl": "",
       "id": "act-20261225-12"
+    },
+    {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-25",
+      "title": "中科三环(000970)披露董事会换届选举结果",
+      "description": "中科三环披露董事会换届选举结果，12月25日股价下跌0.52%。",
+      "source": "东方财富网",
+      "sourceUrl": "https://caifuhao.eastmoney.com/news/20261225180214477816550",
+      "id": "act-20261225-03"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-25",
+      "title": "新浪稀土热点小时报丨2026年12月22日14时_今日实时稀土热点速递",
+      "description": "稀土永磁概念盘中异动拉升，英洛华触及涨停。",
+      "source": "新浪网",
+      "sourceUrl": "",
+      "id": "act-20261225-12"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-25",
+      "title": "宁波韵升",
+      "description": "宁波韵升资讯更新。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261225-13"
+    },
+    {
+      "company": "jinli",
+      "companyName": "金力永磁",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-25",
+      "title": "磁材连板与减速器业绩:标签共振,收入分层",
+      "description": "金力永磁前三季度机器人及工业伺服电机板块营收4.28亿元、同比增长101.77%。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261225-15"
     },
     {
       "company": "jinli",
@@ -1345,6 +1405,18 @@
       "source": "同花顺财经网",
       "sourceUrl": "https://stock.10jqka.com.cn/20261225/c683270535.shtml",
       "id": "act-20261224-08"
+    },
+    {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-24",
+      "title": "中科三环:董事会审议通过《关于聘任公司高级管理人员的议案》等多项议案",
+      "description": "中科三环董事会审议通过《关于聘任公司高级管理人员的议案》等多项议案。",
+      "source": "百家号",
+      "sourceUrl": "http://baijiahao.baidu.com/s?id=1885455627389821980&wfr=spider&for=pc",
+      "id": "act-20261224-04"
     },
     {
       "company": "jinli",
@@ -1527,6 +1599,42 @@
       "id": "act-20261223-11"
     },
     {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-23",
+      "title": "中科三环将于2026年12月24日召开2026年第三次临时股东大会",
+      "description": "中科三环将于2026年12月24日召开2026年第三次临时股东大会。",
+      "source": "东方财富网",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612233962299062.html",
+      "id": "act-20261223-05"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-23",
+      "title": "2连板英洛华:公司产品在具身机器人领域业务尚处初期阶段",
+      "description": "英洛华披露股票交易异常波动公告，公司产品在具身机器人领域业务尚处初期阶段。",
+      "source": "证券时报网",
+      "sourceUrl": "https://stcn.com/article/detail/4393594.html",
+      "id": "act-20261223-07"
+    },
+    {
+      "company": "yunsheng",
+      "companyName": "宁波韵升",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-23",
+      "title": "宁波韵升(600366)股吧_宁波韵升怎么样_分析讨论社区—东方财富网",
+      "description": "宁波韵升股吧信息更新。",
+      "source": "东方财富网",
+      "sourceUrl": "https://guba.eastmoney.com/o/list,600366,1008313951,f.html",
+      "id": "act-20261223-14"
+    },
+    {
       "company": "yingluohua",
       "companyName": "英洛华",
       "dimension": "market",
@@ -1693,6 +1801,54 @@
       "source": "腾讯网",
       "sourceUrl": "",
       "id": "act-20261222-20"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-22",
+      "title": "英洛华2026年12月23日涨停分析:稀土永磁+产能扩张+业绩高增",
+      "description": "英洛华触及涨停，公司主营钕铁硼永磁材料等核心业务，前三季度营收同比增长28.86%。",
+      "source": "新浪网",
+      "sourceUrl": "https://finance.sina.cn/2026-12-23/detail-inkfasik7725802.d.html",
+      "id": "act-20261222-08"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-22",
+      "title": "英洛华2026年12月22日涨停分析:稀土永磁+产能扩张+业绩高增",
+      "description": "英洛华涨超9%，公司主营钕铁硼永磁材料等核心业务，前三季度营收同比增长28.86%。",
+      "source": "新浪网",
+      "sourceUrl": "https://finance.sina.cn/2026-12-22/detail-inkeyiae1972243.d.html",
+      "id": "act-20261222-09"
+    },
+    {
+      "company": "yingluohua",
+      "companyName": "英洛华",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-22",
+      "title": "A股公司研究,英洛华:机器人还没订单,股价为什么先涨停了?",
+      "description": "英洛华涨超9%，公司磁材和机电产品在具身机器人领域的业务尚处于开拓培育初期。",
+      "source": "百家号",
+      "sourceUrl": "http://baijiahao.baidu.com/s?id=1885277578925255179&wfr=spider&for=pc",
+      "id": "act-20261222-10"
+    },
+    {
+      "company": "jinli",
+      "companyName": "金力永磁",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-22",
+      "title": "稀土永磁:核心布局的10家公司",
+      "description": "金力永磁前三季度机器人及工业伺服电机板块营收4.28亿元、同比增长101.77%。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261222-16"
     },
     {
       "company": "yunsheng",
@@ -2751,6 +2907,18 @@
       "id": "act-20261209-02"
     },
     {
+      "company": "sanhuan",
+      "companyName": "中科三环",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-09",
+      "title": "中科三环披露董事会换届选举结果",
+      "description": "中科三环披露董事会换届选举结果。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261209-06"
+    },
+    {
       "company": "yingluohua",
       "companyName": "英洛华",
       "dimension": "market",
@@ -3145,6 +3313,18 @@
       "source": "东方财富网",
       "sourceUrl": "",
       "id": "act-20261204-08"
+    },
+    {
+      "company": "dadi",
+      "companyName": "大地熊",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-04",
+      "title": "大地熊2026年11月29日接待4家机构调研",
+      "description": "2026年11月29日，大地熊接待4家机构调研。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261204-01"
     },
     {
       "company": "dadi",
@@ -4105,6 +4285,18 @@
       "source": "东方财富网",
       "sourceUrl": "",
       "id": "act-20261201-07"
+    },
+    {
+      "company": "dadi",
+      "companyName": "大地熊",
+      "dimension": "market",
+      "dimensionName": "市场",
+      "date": "2026-12-01",
+      "title": "大地熊因“有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券”披露龙虎榜信息",
+      "description": "大地熊因股价涨幅达到15%被披露在龙虎榜上。",
+      "source": "东方财富网",
+      "sourceUrl": "",
+      "id": "act-20261201-02"
     },
     {
       "company": "yingluohua",
